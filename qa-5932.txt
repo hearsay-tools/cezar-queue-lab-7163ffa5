@@ -1,1 +1,2 @@
 qa: contribute
+qa: read
